@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use a shared LexForge provider with browser-local persistence; this prototype explicitly has no backend.
+- Keep the five simulated agents in src/agents and attach quotes only from corpus section IDs; this makes citation verification deterministic.
+- Place shared navigation and the sole main landmark around the root Outlet; each content route owns its metadata.
